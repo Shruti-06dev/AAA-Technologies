@@ -1,0 +1,8 @@
+node_modules
+dist
+ecosystem
+.git
+.playwright-mcp
+*.log
+Dockerfile
+.dockerignore

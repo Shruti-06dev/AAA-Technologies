@@ -1,0 +1,10 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: aaa-sentinel:latest
+    container_name: aaa-sentinel
+    ports:
+      - "5174:80"   # open http://localhost:5174/
+    restart: unless-stopped
