@@ -38,9 +38,10 @@ export const sentinelMenu = [
     items: sentinelServices.map((s, i) => ({ label: s.title, page: `services/${serviceSlugs[i]}` })),
   },
   { key: 'expertise', label: 'Expertise', page: 'expertise', prefix: 'expertise' },
-  { key: 'ai', label: 'AI Assurance', page: 'ai-assurance', prefix: 'ai-assurance' },
+  // AI ASSURANCE HEADER LINK: temporarily hidden. The /ai-assurance pages still work.
+  // { key: 'ai', label: 'AI Assurance', page: 'ai-assurance', prefix: 'ai-assurance' },
   { key: 'engagement', label: 'Engagement', page: 'engagement', prefix: 'engagement' },
-  { key: 'products', label: 'Products', items: products.map((p) => ({ label: p.name, page: `products/${p.slug}` })) },
+  { key: 'products', label: 'AI Products', items: products.map((p) => ({ label: p.name, page: `products/${p.slug}` })) },
   {
     key: 'investor', label: 'Investor', page: 'investors/relations',
     items: [
