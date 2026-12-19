@@ -34,13 +34,13 @@ export default function ReportMock() {
       <div className="relative overflow-hidden rounded-xl border border-[var(--color-line)] bg-white shadow-[0_1px_2px_rgba(26,16,64,.06),0_12px_32px_-12px_rgba(53,38,143,.22),0_32px_64px_-32px_rgba(53,38,143,.18),inset_0_1px_0_rgba(255,255,255,.8)]">
         <div className="flex items-center justify-between border-b border-[var(--color-line)] bg-tint/70 px-5 py-3">
           <div className="flex items-center gap-2.5"><span className="flex h-7 w-7 items-center justify-center rounded-md bg-brand text-white"><FileText size={15} /></span><div><p className="text-[13px] font-semibold text-ink">IT Security Audit: Summary</p><p className="text-[11px] text-slate-500">Sample report · fictional data</p></div></div>
-          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-wider text-amber-700 ring-1 ring-amber-200">Illustrative</span>
+          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-amber-700 ring-1 ring-amber-200">Illustrative</span>
         </div>
         <div className="grid gap-4 p-5 sm:grid-cols-[auto_1fr]">
           <div className="relative h-[104px] w-[104px]">
             <svg viewBox="0 0 100 100" className="-rotate-90"><circle cx="50" cy="50" r={R} fill="none" stroke="#ecebf7" strokeWidth="9" />
               <motion.circle cx="50" cy="50" r={R} fill="none" stroke="#35268F" strokeWidth="9" strokeLinecap="round" strokeDasharray={C} initial={{ strokeDashoffset: C }} whileInView={{ strokeDashoffset: C * (1 - score / 100) }} viewport={{ once: true }} transition={{ duration: 1.6, delay: 0.3, ease: 'easeOut' }} /></svg>
-            <div className="absolute inset-0 flex flex-col items-center justify-center"><span className="text-2xl font-bold text-ink">{score}</span><span className="text-[9px] font-semibold uppercase tracking-wider text-slate-500">Risk index</span></div>
+            <div className="absolute inset-0 flex flex-col items-center justify-center"><span className="text-2xl font-bold text-ink">{score}</span><span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Risk index</span></div>
           </div>
           <div className="space-y-2.5">
             {sevBars.map(([k, n, c], i) => (
@@ -54,11 +54,11 @@ export default function ReportMock() {
         </div>
         <div className="px-5 pb-5">
           <table className="w-full table-fixed text-left text-[12px]">
-            <thead><tr className="border-y border-[var(--color-line)] text-[10.5px] uppercase tracking-wider text-slate-500"><th className="w-14 py-2 font-semibold">ID</th><th className="font-semibold">Finding</th><th className="w-[72px] font-semibold">Severity</th><th className="hidden w-[132px] font-semibold sm:table-cell">Status</th></tr></thead>
+            <thead><tr className="border-y border-[var(--color-line)] text-[11px] uppercase tracking-wider text-slate-500"><th className="w-14 py-2 font-semibold">ID</th><th className="font-semibold">Finding</th><th className="w-[72px] font-semibold">Severity</th><th className="hidden w-[132px] font-semibold sm:table-cell">Status</th></tr></thead>
             <tbody className="divide-y divide-[var(--color-line)]">
               {rows.map(([id, f, s], i) => (
                 <tr key={id}><td className="h-10 py-2.5 font-mono text-slate-500">{id}</td><td title={f} className="truncate pr-3 font-medium text-ink">{f}</td>
-                  <td><span className={`rounded px-1.5 py-0.5 text-[10.5px] font-semibold ring-1 ${sevCls[s]}`}>{s}</span></td>
+                  <td><span className={`rounded px-1.5 py-0.5 text-[11px] font-semibold ring-1 ${sevCls[s]}`}>{s}</span></td>
                   <td className={`hidden whitespace-nowrap font-medium sm:table-cell ${statCls[statuses[st[i]]]}`}>{statuses[st[i]]}</td></tr>
               ))}
             </tbody>
@@ -67,7 +67,7 @@ export default function ReportMock() {
       </div>
       <div className="relative mt-4 inline-block rounded-lg border border-[var(--color-line)] bg-white px-4 py-3 shadow-[0_1px_2px_rgba(26,16,64,.06),0_10px_24px_-12px_rgba(53,38,143,.22)]">
         <p className="mb-2 text-[11px] font-semibold text-ink">Audit progress</p>
-        <ol className="flex items-center gap-2 text-[10.5px] font-medium">
+        <ol className="flex flex-wrap items-center gap-2 text-[11px] font-medium">
           {['Discover', 'Assess', 'Identify', 'Report'].map((s, i) => (
             <li key={s} className="flex items-center gap-2">{i < 2 ? <CheckCircle2 size={14} className="text-leaf" /> : i === 2 ? <i className="pulse-dot h-3 w-3 rounded-full bg-brand" /> : <i className="h-3 w-3 rounded-full border border-slate-300" />}<span className={i < 3 ? 'text-ink' : 'text-slate-400'}>{s}</span>{i < 3 && <span className="h-px w-3 bg-slate-300" />}</li>
           ))}

@@ -2,6 +2,7 @@
 //  - the main site (http://localhost:5173): header, dropdown pages, hero, USPs, services
 //  - AAA-Technologies-Portal.html: Expertise, AI Assurance and Engagement Models
 import { services } from './content'
+import { products } from './products'
 
 // The main site lists 6 services (no "Cyber Security & Forensics" tile).
 export const sentinelServices = services.slice(0, 6)
@@ -20,8 +21,6 @@ export const headerActions = {
 
 // Menu items open an inner page ({ page }: /<page>) or jump to a section of the landing page ({ section }).
 export const serviceSlugs = ['it-security-audit', 'it-assurance-compliance', 'it-systems-audit', 'cyber-security-audit', 'it-governance', 'dpdp-compliance']
-export const productSlugs = [['Aquilax', 'aquilax'], ['OneFirewall', 'onefirewall'], ['Vulnixo', 'vulnixo'], ['WAP', 'wap'], ['DPDP Tool', 'dpdp-tool'], ['Digital Forensic Lab', 'digital-forensic-lab']]
-
 export const sentinelMenu = [
   {
     key: 'about', label: 'About Us', page: 'about/overview',
@@ -41,12 +40,7 @@ export const sentinelMenu = [
   { key: 'expertise', label: 'Expertise', page: 'expertise', prefix: 'expertise' },
   { key: 'ai', label: 'AI Assurance', page: 'ai-assurance', prefix: 'ai-assurance' },
   { key: 'engagement', label: 'Engagement', page: 'engagement', prefix: 'engagement' },
-  // PRODUCTS HEADER MENU: temporarily disabled. Uncomment this entry to bring the header dropdown back.
-  // The /products pages and routes are untouched.
-  // {
-  //   key: 'products', label: 'Products', page: 'products',
-  //   items: productSlugs.map(([label, slug]) => ({ label, page: `products/${slug}` })),
-  // },
+  { key: 'products', label: 'Products', items: products.map((p) => ({ label: p.name, page: `products/${p.slug}` })) },
   {
     key: 'investor', label: 'Investor', page: 'investors/relations',
     items: [

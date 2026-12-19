@@ -50,7 +50,7 @@ function ServicesIndex() {
           ))}
         </Reveal>
         <div className="glass mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-6">
-          <div><b className="text-lg text-ink">Not sure where to start?</b><p className="text-slate-600">Tell us about your organization. Our team will point you in the right direction, no sales pressure.</p></div>
+          <div><b className="text-lg text-ink">Not sure where to start?</b><p className="text-slate-600">Tell us about your organisation. Our team will point you in the right direction, no sales pressure.</p></div>
           <Cta to="contact">Talk to Our Team</Cta>
         </div>
       </div></section>
@@ -111,7 +111,7 @@ function ExpertiseIndex() {
         <Reveal as="ul" className="grid gap-5 md:grid-cols-2">
           {expertise.map((p) => (
             <li key={p.id}><ViewLink to={`expertise/${p.id}`} className="depth-card flex h-full flex-col gap-3 rounded-2xl border border-[var(--color-line)] bg-white p-7 transition-colors hover:bg-tint">
-              <span className="flex items-center gap-3"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand/10 text-brand">{(() => { const I = practiceIcon[p.id]; return <I size={22} /> })()}</span><span className="font-mono text-[10.5px] uppercase tracking-[.2em] text-brand">{p.kicker}</span></span>
+              <span className="flex items-center gap-3"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand/10 text-brand">{(() => { const I = practiceIcon[p.id]; return <I size={22} /> })()}</span><span className="font-mono text-[11px] uppercase tracking-[.2em] text-brand">{p.kicker}</span></span>
               <b className="text-2xl text-ink">{p.label}</b>
               <span className="leading-relaxed text-slate-600">{p.title}</span>
               <span className="flex flex-wrap gap-2">{p.stds.slice(0, 4).map((s) => <i key={s} className="rounded-full border border-[var(--color-line)] px-3 py-0.5 text-[12px] not-italic text-[#524f78]">{s}</i>)}</span>
@@ -349,7 +349,7 @@ function Contact() {
           {field('fullName', 'Full name', { autoComplete: 'name', placeholder: 'Enter your full name' })}
           {field('email', 'Email', { type: 'email', autoComplete: 'email', placeholder: 'office@company.com' })}
           {field('phone', 'Phone', { type: 'tel', inputMode: 'numeric', autoComplete: 'tel', placeholder: '10-Digit Mobile Number' })}
-          {field('organization', 'Organisation', { autoComplete: 'organization', placeholder: 'Company or Organization Name' })}
+          {field('organization', 'Organisation', { autoComplete: 'organization', placeholder: 'Company or Organisation Name' })}
           <label className={`${lbl} sm:col-span-2`}>Service
             <select className={`${inp} mt-3`} {...bind('service')}>
               <option value="">Select service</option>{serviceOptions.map((o) => <option key={o}>{o}</option>)}

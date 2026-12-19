@@ -2,7 +2,7 @@
  "svc": {
   "it-security-audit": {
    "paras": [
-    "It is an audit on the level of information security in an organization. Most commonly the controls being audited can be categorized to technical, physical and administrative.",
+    "It is an audit on the level of information security in an organisation. Most commonly the controls being audited can be categorized to technical, physical and administrative.",
     "Auditing information security covers topics from auditing the physical security of data centers to auditing the logical security of databases and highlights key components to look for and different methods for auditing these areas. When centered on the IT aspects, it encompasses much more than just Information Technology.",
     "Conducted on the following basic Principles of audit:"
    ],
@@ -50,7 +50,7 @@
   "it-systems-audit": {
    "paras": [
     "It is an examination of the management controls within an Information technology (IT) infrastructure to safeguard assets and ensure data integrity.",
-    "It is an examination of the management controls within an Information technology (IT) infrastructure. The evaluation of obtained evidence determines if the information systems are safeguarding assets, maintaining data integrity, and operating effectively to achieve the organization's goals or objectives."
+    "It is an examination of the management controls within an Information technology (IT) infrastructure. The evaluation of obtained evidence determines if the information systems are safeguarding assets, maintaining data integrity, and operating effectively to achieve the organisation's goals or objectives."
    ],
    "lists": {
     "auditTypes": [
@@ -78,11 +78,11 @@
   },
   "cyber-security-audit": {
    "paras": [
-    "The objective is to provide Management with an assessment of an organization's cyber security Policies and procedures and identify Regulatory deficiencies.",
-    "The objective of a cyber security audit is to provide Management with an assessment of an organization’s cyber security Policies and procedures and their operating effectiveness. Additionally, cyber security audits identify internal control and Regulatory deficiencies that could put the organization at risk.",
+    "The objective is to provide Management with an assessment of an organisation's cyber security Policies and procedures and identify Regulatory deficiencies.",
+    "The objective of a cyber security audit is to provide Management with an assessment of an organisation’s cyber security Policies and procedures and their operating effectiveness. Additionally, cyber security audits identify internal control and Regulatory deficiencies that could put the organisation at risk.",
     "There are many approaches available for specifying cyber security control environments, such as NIST Special Publication (SP)800-53 Revision 4. SP 800-53 provides guidelines for selecting and specifying security controls for information systems supporting executive agencies of the federal government.",
-    "Management ultimately owns the risk decisions made for the organization. Therefore, it has a vested interest in ensuring that cyber security controls exist and are operating effectively. Decisions are typically made based on guidance received during the risk management processes.",
-    "Risk assessments are typically made based on guidance by the security officer at an organization. The objective in any risk assessment is twofold: to communicate the state of the risk clearly and to identify ways in which to address and mitigate that risk.",
+    "Management ultimately owns the risk decisions made for the organisation. Therefore, it has a vested interest in ensuring that cyber security controls exist and are operating effectively. Decisions are typically made based on guidance received during the risk management processes.",
+    "Risk assessments are typically made based on guidance by the security officer at an organisation. The objective in any risk assessment is twofold: to communicate the state of the risk clearly and to identify ways in which to address and mitigate that risk.",
     "The risk landscape is ever-changing. It is important to have defined processes, trained resources, and a governance framework to ensure appropriate actions are carried out to address current and emerging threats.",
     "Auditing is a critical security measure in today's global digital economy. The internal audit department plays a vital role by providing an objective evaluation of controls and making recommendations to improve them, assisting senior management and the board in understanding cyber risks."
    ],
@@ -101,7 +101,7 @@
     "IT Governance is the system by which IT activities in a Company or enterprise are directed and controlled to achieve business objectives with the ultimate objective to achieve stakeholder needs.",
     "IT governance emphasizes Information Technology Systems, their risk management, and its performance. It ensures that the investments made on IT yield fruitful results, which mitigate IT-associated risks and threats.",
     "IT Governance It can be divided in two parts:",
-    "IT Governance helps to optimize the value of an organization’s IT-enabled investments by:",
+    "IT Governance helps to optimise the value of an organisation’s IT-enabled investments by:",
     "Broadly our Company provides IT Governance audits according to following standards / models:"
    ],
    "lists": {
@@ -109,7 +109,7 @@
      "Establishing the governance, monitoring and control framework",
      "Providing strategic direction for aligning projects with strategic goals and objectives (Enterprise Portfolio management)",
      "Facilitating system selection to align objectives with solutions",
-     "Reviewing quality assurance and organizational readiness capabilities people and tools"
+     "Reviewing quality assurance and organisational readiness capabilities people and tools"
     ],
     "frameworks": [
      {
@@ -140,8 +140,8 @@
   },
   "dpdp-compliance": {
    "paras": [
-    "End-to-end services to help your organization meet India's Digital Personal Data Protection obligations.",
-    "Achieving DPDP compliance is essential for any organization processing personal data in India under the Digital Personal Data Protection Act, 2023. Compliance requires implementing robust frameworks for lawfulness, valid consent, purpose limitation, data minimization, accuracy, storage limitation, and absolute accountability. Our comprehensive DPDP compliance services enable organizations to seamlessly deploy these safety controls, manage regulatory risks, and establish a privacy-first operational posture.",
+    "End-to-end services to help your organisation meet India's Digital Personal Data Protection obligations.",
+    "Achieving DPDP compliance is essential for any organisation processing personal data in India under the Digital Personal Data Protection Act, 2023. Compliance requires implementing robust frameworks for lawfulness, valid consent, purpose limitation, data minimization, accuracy, storage limitation, and absolute accountability. Our comprehensive DPDP compliance services enable organisations to seamlessly deploy these safety controls, manage regulatory risks, and establish a privacy-first operational posture.",
     "Not sure where your organisation stands?",
     "Start with a readiness assessment — we'll map your obligations and hand you a clear path forward."
    ],
@@ -245,7 +245,7 @@
   },
   {
    "year": "2021",
-   "desc": "One of the 54,439 organizations in India to receive certificate of appreciation to honour GST Tax payers",
+   "desc": "One of the 54,439 organisations in India to receive certificate of appreciation to honour GST Tax payers",
    "icon": null
   },
   {
@@ -366,7 +366,7 @@
   {
    "year": "2011",
    "title": "Technical Excellence",
-   "desc": "Best Cyber Security organization",
+   "desc": "Best Cyber Security organisation",
    "image": "/images/award_pride_of_bharat.png"
   },
   {

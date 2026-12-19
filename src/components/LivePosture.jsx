@@ -85,7 +85,7 @@ export default function LivePosture() {
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
                 <b className="text-4xl font-bold tracking-tight tabular-nums text-ink">{Math.round(risk)}</b>
-                <span className="font-mono text-[9px] uppercase tracking-[.14em] text-slate-500">Risk index</span>
+                <span className="font-mono text-[11px] uppercase tracking-[.14em] text-slate-500">Risk index</span>
               </div>
             </div>
             <div className="mt-3"><canvas ref={chartRef} role="img" className="block h-[110px] w-full" aria-label="Simulated events per minute" /></div>

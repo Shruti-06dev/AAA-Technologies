@@ -10,7 +10,7 @@ const SentinelPage = lazy(() => import('./pages/SentinelPage'))
 // import HomePage from './pages/HomePage'
 
 export default function App() {
-  useEffect(() => { document.title = 'AAA Sentinel — Live Infrastructure Audit View (Redesign Demo)' }, [])
+  useEffect(() => { document.title = 'AAA Technologies — Cyber Security & IT Audit' }, [])
   return (
     <Suspense fallback={null}>
       <SentinelPage />

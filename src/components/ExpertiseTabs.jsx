@@ -11,7 +11,7 @@ import { ViewLink } from './PageShell'
 export function PracticePanel({ cur, link = false }) {
   return (
     <>
-      <p className="font-mono text-[10.5px] uppercase tracking-[.2em] text-brand">{cur.kicker}</p>
+      <p className="font-mono text-[11px] uppercase tracking-[.2em] text-brand">{cur.kicker}</p>
                       <h3 className="mt-2 text-2xl font-bold text-ink">{cur.title}</h3>
                       <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">{cur.intro}</p>
       
@@ -19,7 +19,7 @@ export function PracticePanel({ cur, link = false }) {
                         {cur.stds.map((s) => <li key={s} className="rounded-full border border-[var(--color-line)] bg-white px-3 py-1 text-[12.5px] font-medium text-[#524f78]">{s}</li>)}
                       </ul>
       
-                      <p className="mt-6 font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-400">Sub-services</p>
+                      <p className="mt-6 font-mono text-[11px] uppercase tracking-[.2em] text-slate-400">Sub-services</p>
                       <ul className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
                         {cur.items.map(([t, d]) => (
                           <li key={t} className="rounded-xl border border-[var(--color-line)] bg-white p-4">
@@ -31,13 +31,13 @@ export function PracticePanel({ cur, link = false }) {
       
                       <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.4fr]">
                         <div>
-                          <p className="font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-400">What you receive</p>
+                          <p className="font-mono text-[11px] uppercase tracking-[.2em] text-slate-400">What you receive</p>
                           <ul className="mt-3 space-y-2">
                             {cur.dels.map((d) => <li key={d} className="flex items-start gap-2 text-[14px] text-ink"><Check size={16} className="mt-0.5 shrink-0 text-leaf" /> {d}</li>)}
                           </ul>
                         </div>
                         <div>
-                          <p className="font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-400">Methodology</p>
+                          <p className="font-mono text-[11px] uppercase tracking-[.2em] text-slate-400">Methodology</p>
                           <ol className="mt-3 grid gap-2 sm:grid-cols-5">
                             {cur.steps.map(([t, d], n) => (
                               <li key={t} className="rounded-lg border border-[var(--color-line)] bg-[#faf9ff] p-3">

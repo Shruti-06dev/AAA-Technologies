@@ -17,7 +17,7 @@ export default function ThreatMap() {
         <Reveal className="relative mx-auto aspect-square w-full max-w-[460px]">
           <div className="absolute inset-0 rounded-full border border-white/10" aria-hidden="true" />
           <Globe className="absolute inset-0 h-full w-full" onAttack={onAttack} />
-          <div className="absolute bottom-0 left-1/2 flex -translate-x-1/2 gap-5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
+          <div className="absolute bottom-0 left-1/2 flex -translate-x-1/2 gap-5 font-mono text-[11px] uppercase tracking-wider text-slate-400">
             <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-rose-400" />Attempt</span>
             <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-emerald-400" />Protected hub</span>
           </div>
@@ -27,7 +27,7 @@ export default function ThreatMap() {
           <SectionHeading dark eyebrow="Visibility" title={<>Understand risks before they become <span className="text-[#a99bff]">threats.</span></>} sub="Eight threat vectors an audit examines, shown with sample values. Illustrative only: no real threat data or customer systems." />
           <div className="mt-5 grid grid-cols-3 gap-3">
             {[['Events analysed', stats.total], ['Blocked', stats.blocked], ['Flagged', stats.flagged]].map(([k, v]) => (
-              <div key={k} className="rounded-lg border border-white/10 bg-white/[.04] px-4 py-2.5"><p className="font-mono text-xl tabular-nums text-white">{v}</p><p className="font-mono text-[9.5px] uppercase tracking-wider text-slate-500">{k}</p></div>
+              <div key={k} className="rounded-lg border border-white/10 bg-white/[.04] px-4 py-2.5"><p className="font-mono text-xl tabular-nums text-white">{v}</p><p className="font-mono text-[11px] uppercase tracking-wider text-slate-500">{k}</p></div>
             ))}
           </div>
           <div className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5">
@@ -41,9 +41,9 @@ export default function ThreatMap() {
           <ul className="mt-4 h-[210px] space-y-1.5 overflow-hidden" aria-label="Simulated event stream" aria-live="off">
             {events.map((e) => (
               <motion.li key={e.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }} className="grid h-[48px] overflow-hidden grid-cols-[auto_1fr_auto] items-center gap-3 rounded-md border border-white/[.07] bg-white/[.04] px-3 py-1.5">
-                <span className="font-mono text-[10px] text-slate-500">{e.time}</span>
-                <span className="min-w-0"><span className="block truncate text-[12.5px] text-slate-100">{e.msg}</span><span className="font-mono text-[10px] text-slate-500">{threats.find((t) => t.id === e.cat).label} · {e.origin} · <span className="text-emerald-300/90">{e.action}</span></span></span>
-                <span className={`rounded px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span>
+                <span className="font-mono text-[11px] text-slate-500">{e.time}</span>
+                <span className="min-w-0"><span className="block truncate text-[12.5px] text-slate-100">{e.msg}</span><span className="font-mono text-[11px] text-slate-500">{threats.find((t) => t.id === e.cat).label} · {e.origin} · <span className="text-emerald-300/90">{e.action}</span></span></span>
+                <span className={`rounded px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span>
               </motion.li>
             ))}
           </ul>

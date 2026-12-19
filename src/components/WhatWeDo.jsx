@@ -24,7 +24,7 @@ function Panel({ s, i, active }) {
         </div>
       </div>
       <div className="mt-5 border-t border-[var(--color-line)] pt-4">
-        <p className="mb-2.5 font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-500">Audit areas</p>
+        <p className="mb-2.5 font-mono text-[11px] uppercase tracking-[.2em] text-slate-500">Audit areas</p>
         <ul className="flex flex-wrap gap-2">
           {s.areas.map((a, k) => (
             <motion.li key={a} initial={{ opacity: 0, y: 8 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 + k * 0.05 }} className="flex items-center gap-1.5 rounded-full bg-tint px-3 py-1 text-[12.5px] font-medium text-ink"><Check size={13} className="text-leaf" />{a}</motion.li>
@@ -58,7 +58,7 @@ export default function WhatWeDo() {
         <div ref={wrap} className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-12">
           <aside className="hidden lg:block">
             <div className="sticky top-28">
-              <p className="mb-3 font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-500">Our services</p>
+              <p className="mb-3 font-mono text-[11px] uppercase tracking-[.2em] text-slate-500">Our services</p>
               <div className="relative pl-5">
                 <span className="absolute bottom-1 left-0 top-1 w-px bg-[var(--color-line)]" aria-hidden="true" />
                 <motion.span className="absolute left-0 top-1 w-px origin-top bg-brand" style={{ scaleY: prog, bottom: '0.25rem' }} aria-hidden="true" />

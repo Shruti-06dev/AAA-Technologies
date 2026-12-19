@@ -13,7 +13,7 @@ export default function Leadership() {
               <div className="group h-full rounded-lg border border-[var(--color-line)] bg-white p-4 text-center transition-colors hover:border-brand/40">
                 <div className="mx-auto h-24 w-24 overflow-hidden rounded-full ring-2 ring-brand/15 transition group-hover:ring-brand/50"><img src={`/img/team/${p.img}`} alt={p.name} loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-110" /></div>
                 <h3 className="mt-3 text-[13.5px] font-semibold leading-tight text-ink">{p.name}</h3>
-                <p className="mt-1.5 text-[10.5px] font-bold uppercase leading-tight tracking-wider text-leaf">{p.role}</p>
+                <p className="mt-1.5 text-[11px] font-bold uppercase leading-tight tracking-wider text-leaf">{p.role}</p>
               </div>
             </Reveal>
           ))}

@@ -25,25 +25,25 @@ function Console() {
   return (
     <div className="relative overflow-hidden rounded-xl border border-white/15 bg-[#0d0830]/85 text-slate-200 shadow-[0_40px_90px_-30px_rgba(0,0,0,.7)] backdrop-blur-md">
       <div className="flex items-center justify-between border-b border-white/10 px-4 py-2.5">
-        <div className="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-widest text-indigo-200/80"><Activity size={13} /> Security operations console</div>
-        <span className="flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-emerald-300"><i className="pulse-dot h-1.5 w-1.5 rounded-full bg-emerald-400" /> Simulation</span>
+        <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-indigo-200/80"><Activity size={13} /> Security operations console</div>
+        <span className="flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-widest text-emerald-300"><i className="pulse-dot h-1.5 w-1.5 rounded-full bg-emerald-400" /> Simulation</span>
       </div>
       <div className="grid md:grid-cols-[1fr_1fr]">
         <div className="relative aspect-square max-h-[300px] w-full min-h-[240px]">
           <Globe className="absolute inset-0 h-full w-full" onAttack={onAttack} />
-          <div className="absolute bottom-2 left-4 flex gap-4 font-mono text-[10px] uppercase tracking-wider text-slate-400">
+          <div className="absolute bottom-2 left-4 flex gap-4 font-mono text-[11px] uppercase tracking-wider text-slate-400">
             <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-rose-400" />Attempt</span>
             <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-emerald-400" />Protected hub</span>
           </div>
         </div>
         <div className="flex flex-col border-t border-white/10 md:border-l md:border-t-0">
-          <p className="px-4 pt-3 font-mono text-[10px] uppercase tracking-[.2em] text-slate-500">Sample event stream</p>
+          <p className="px-4 pt-3 font-mono text-[11px] uppercase tracking-[.2em] text-slate-500">Sample event stream</p>
           <ul className="h-[306px] space-y-1.5 overflow-hidden px-3 py-2" aria-live="off">
             {events.map((e) => (
               <motion.li key={e.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }} className="h-[66px] overflow-hidden rounded-md border border-white/[.07] bg-white/[.04] px-2.5 py-1.5">
-                <div className="flex items-center justify-between gap-2 font-mono text-[10px] text-slate-500"><span>{e.time} · {e.origin}</span><span className={`rounded px-1.5 py-0.5 uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span></div>
+                <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-slate-500"><span>{e.time} · {e.origin}</span><span className={`rounded px-1.5 py-0.5 uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span></div>
                 <p title={e.msg} className="mt-0.5 truncate text-[12px] leading-snug text-slate-200">{e.msg}</p>
-                <p className="font-mono text-[10px] text-emerald-300/90">→ {e.action}</p>
+                <p className="font-mono text-[11px] text-emerald-300/90">→ {e.action}</p>
               </motion.li>
             ))}
           </ul>
@@ -51,11 +51,11 @@ function Console() {
       </div>
       <div className="grid grid-cols-[repeat(3,auto)_1fr] items-center gap-5 border-t border-white/10 px-4 py-2.5">
         {[['Events analysed', stats.total], ['Blocked', stats.blocked], ['Flagged', stats.flagged]].map(([k, v]) => (
-          <div key={k}><p className="min-w-[3ch] font-mono text-lg tabular-nums text-white">{v}</p><p className="font-mono text-[9px] uppercase tracking-wider text-slate-500">{k}</p></div>
+          <div key={k}><p className="min-w-[3ch] font-mono text-lg tabular-nums text-white">{v}</p><p className="font-mono text-[11px] uppercase tracking-wider text-slate-500">{k}</p></div>
         ))}
         <Spark data={series} />
       </div>
-      <p className="border-t border-white/10 px-4 py-1.5 text-center font-mono text-[10px] text-slate-500">Illustrative sample values — not live customer data.</p>
+      <p className="border-t border-white/10 px-4 py-1.5 text-center font-mono text-[11px] text-slate-500">Illustrative sample values — not live customer data.</p>
     </div>
   )
 }
@@ -65,7 +65,7 @@ function AuditCard() {
   return (
     <div className="absolute -bottom-[4.5rem] left-4 hidden rounded-lg bg-white px-4 py-3 shadow-xl shadow-black/40 lg:block">
       <p className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-ink"><ShieldCheck size={14} className="text-leaf" /> Audit in progress <span className="font-normal text-slate-400">· sample</span></p>
-      <ol className="flex items-center gap-2 text-[10.5px] font-medium">
+      <ol className="flex items-center gap-2 text-[11px] font-medium">
         {steps.map((s, i) => (
           <li key={s} className="flex items-center gap-2">
             {i < 2 ? <CheckCircle2 size={14} className="text-leaf" /> : i === 2 ? <i className="pulse-dot h-3 w-3 rounded-full bg-brand" /> : <i className="h-3 w-3 rounded-full border border-slate-300" />}
@@ -90,7 +90,7 @@ function Chip({ x, y, depth, icon: I, tone, label, value, className = '' }) {
   return (
     <motion.div style={{ x, y, z: depth }} className={`absolute hidden items-center gap-2.5 rounded-xl border border-white/20 bg-white/10 px-3.5 py-2.5 shadow-[0_24px_50px_-20px_rgba(0,0,0,.8)] backdrop-blur-xl md:flex ${className}`}>
       <span className={`flex h-8 w-8 items-center justify-center rounded-lg ${tone}`}><I size={16} /></span>
-      <span className="leading-tight"><span className="block font-mono text-[9.5px] uppercase tracking-widest text-indigo-200/80">{label}</span><span className="block text-sm font-bold text-white">{value}</span></span>
+      <span className="leading-tight"><span className="block font-mono text-[11px] uppercase tracking-widest text-indigo-200/80">{label}</span><span className="block text-sm font-bold text-white">{value}</span></span>
     </motion.div>
   )
 }

@@ -19,7 +19,7 @@ export default function Footer({ route = '/' }) {
       <div className="mx-auto grid max-w-none gap-10 px-[clamp(1.125rem,4.5vw,5.5rem)] py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr_1.4fr]">
         <div>
           <span className="inline-block rounded-md bg-white p-2 shadow-sm"><Logo className="h-12 w-auto" /></span>
-          {isSentinel && <p className="mt-3 font-mono text-[10.5px] font-semibold uppercase tracking-[.16em] text-[#5240e0]">Assessment · Assurance · Accountability · Intelligence</p>}
+          {isSentinel && <p className="mt-3 font-mono text-[11px] font-semibold uppercase tracking-[.16em] text-[#5240e0]">Assessment · Assurance · Accountability · Intelligence</p>}
           <p className="mt-4 max-w-xs text-sm leading-relaxed">{isSentinel ? "India's premier CERT-In empanelled Cyber Security audit and IT assurance company. Securing cyber assets of the nation since 2002." : company.description}</p>
           {isSentinel && <ul className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">{['CERT-In', 'ISO 27001', 'NSE & BSE'].map((b) => <li key={b} className="rounded border border-[var(--color-line)] bg-white px-2.5 py-1 text-[#35268F]">{b}</li>)}</ul>}
         </div>
