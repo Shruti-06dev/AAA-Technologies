@@ -1,0 +1,66 @@
+// The six products: header dropdown and detail pages (/products/<slug>).
+// `summary` is the line under the page title. Everything else appears on the detail page and comes from the
+// product's own site or documentation (`website`), the local DPDP Compliance page, or the AAA Academia course pages.
+// Without a `logo`, `icon` is shown instead. Each product has one button: `website` (external) or `service` (our page).
+export const products = [
+  {
+    slug: 'aquilax', name: 'AquilaX', tag: 'Application security', logo: '/images/products/aquilax.png',
+    website: 'https://aquilax.ai/',
+    summary: 'Finds security flaws in code, containers and web apps.',
+    overview: 'AquilaX is an application and cloud security platform that checks the software an organisation builds and runs. It scans source code, open-source packages, containers, infrastructure files and running web applications, then brings the findings from every scanner into one place. When several scanners report the same problem, it is recorded once, so teams spend less time sorting duplicates. Scans can run inside development pipelines, on only the files changed in a pull request, or on a schedule. Reports can be exported for review, and issues can be raised in GitHub, GitLab or Jira, where developers already track their work.',
+    featuresTitle: 'Key features',
+    features: ['Code, dependency, secrets, container and infrastructure scanning', 'Testing of running web applications and API definitions', 'Duplicate findings merged into one', 'Scans of only the changed files in pull and merge requests', 'SARIF, PDF and CSV exports, including OWASP, CWE and PCI DSS reports', 'Tickets in GitHub, GitLab or Jira'],
+    value: 'Gives development and security teams one view of software risk, so problems can be caught before release.',
+    useCases: ['Security checks in build and release pipelines', 'Reviewing pull requests before they are merged', 'Scheduled scans that track new and resolved findings', 'Preparing compliance-style security reports'],
+  },
+  {
+    slug: 'onefirewall', name: 'OneFirewall', tag: 'Threat intelligence', logo: '/images/products/onefirewall.webp',
+    website: 'https://onefirewall.com/',
+    summary: 'Shared threat intelligence that blocks known attackers.',
+    overview: 'OneFirewall turns threat intelligence shared by an alliance of member organisations into blocking rules on the security tools a business already has. Indicators of malicious activity are collected from members, scored and mapped to the MITRE ATT&CK framework. An agent then sends validated block rules to firewalls, intrusion prevention systems, web application firewalls and SIEM platforms, so existing equipment does not need to be replaced. Organisations can start with a free proof of value, which analyses firewall logs inside their own network and reports malicious traffic that was allowed through.',
+    featuresTitle: 'Key features',
+    features: ['Threat intelligence crowd-sourced from alliance members', 'Crime Scores from 0 to 1000 with MITRE ATT&CK mapping', 'Feeds in STIX 2.1 and TAXII 2.1 formats', 'Block rules sent to firewalls, IPS, WAF and SIEM', 'Connectors for firewall, cloud and SIEM products', 'Free proof of value using your own firewall logs'],
+    value: 'Helps security teams act on known threats quickly, using the equipment they already own.',
+    useCases: ['Blocking addresses already seen attacking others', 'Checking what an existing firewall has let through', 'Sharing intelligence between security operations teams'],
+  },
+  {
+    slug: 'vulnixo', name: 'Vulnixo', tag: 'Offensive security', logo: '/images/products/vulnix0.webp',
+    website: 'https://vulnix0.com/',
+    summary: 'Automated penetration testing and attack surface checks.',
+    overview: 'Vulnixo, written “Vulnix0” by its publisher, is an offensive security platform from OneFirewall Alliance, with AquilaX Security as technology partner. It is used to find, validate and fix vulnerabilities. The platform maps an organisation’s internet-facing assets, runs automated penetration tests using real-world attacker techniques and tests running web applications for weaknesses. It also matches global threat data against your environment and monitors the open and dark web for exposed credentials and sensitive information. An API lets security teams start scans and connect the platform with their own tools.',
+    featuresTitle: 'Key features',
+    features: ['Attack surface management for external-facing assets', 'Automated penetration testing', 'Dynamic testing of running web applications', 'Threat intelligence validation', 'Data leakage detection on the open and dark web', 'API access with key-based authentication'],
+    value: 'Helps organisations see where they are exposed and confirm weaknesses before fixing them.',
+    useCases: ['Discovering internet-facing assets', 'Testing web applications for vulnerabilities', 'Finding leaked credentials and sensitive data'],
+  },
+  {
+    slug: 'wap', name: 'WAP', tag: 'Web protection', logo: '/images/products/wap.svg',
+    website: 'https://webapplicationprotection.com/',
+    summary: 'A web firewall that stops attacks before they hit your site.',
+    overview: 'WAP, or Web Application Protection, is a web application firewall and API protection service that checks each visit to a website before it reaches the server. It works as a reverse proxy, is switched on with a DNS change, and can be hosted or run on your own premises. Protection combines OneFirewall threat intelligence with the OWASP Core Rule Set to stop attacks such as SQL injection and cross-site scripting. It also offers bot defence, rate limiting, login protection, API schema enforcement and automatic HTTPS certificates. It does not absorb large network-level denial-of-service attacks.',
+    featuresTitle: 'Key features',
+    features: ['Known attacking addresses checked at every node', 'OWASP Core Rule Set running on the ModSecurity engine', 'Bot defence with browser challenges and verified crawlers', 'Rate limiting, login protection and automatic IP bans', 'Blocking of API endpoints not declared in your OpenAPI file', 'Free TLS certificates, renewed automatically'],
+    value: 'Adds a layer of protection in front of an existing website or API through a DNS change.',
+    useCases: ['Protecting login pages from password-guessing attacks', 'Blocking scanners and requests for exposed files', 'Limiting admin pages to office IP addresses', 'Defending a site during an active attack'],
+  },
+  {
+    slug: 'dpdp-tool', name: 'DPDP Tool', tag: 'Data protection', icon: 'FileLock2',
+    service: 'services/dpdp-compliance',
+    summary: "Helps organisations meet their obligations under India's DPDP Act, 2023.",
+    overview: 'The DPDP Tool addresses the obligations that India’s Digital Personal Data Protection Act, 2023 places on organisations that process personal data. These include lawful processing, valid consent, purpose limitation, data minimisation, accuracy, storage limitation and accountability. AAA Technologies supports this with a readiness assessment that compares current data practices against the Act and sets out a prioritised remediation roadmap. Its work also covers data mapping, consent management, an outsourced Data Protection Officer, impact assessments, data processing agreements, staff training and ongoing monitoring, helping privacy controls stay current as the DPDP Rules move towards full enforcement.',
+    featuresTitle: 'Areas covered',
+    features: ['DPDP readiness assessment', 'Data mapping and inventory', 'Consent management framework', 'Data Protection Officer as a service', 'Data Protection Impact Assessment', 'Data processing agreements', 'Employee awareness and training', 'Significant Data Fiduciary compliance', 'Ongoing compliance monitoring'],
+    value: 'Gives a clear view of compliance gaps and a practical path to a privacy-first way of working.',
+    useCases: ['Organisations processing personal data in India', 'Preparing for Significant Data Fiduciary duties', 'Reviewing contracts with data processors'],
+  },
+  {
+    slug: 'digital-forensics', name: 'Digital Forensic Lab', tag: 'Investigation', icon: 'Fingerprint',
+    website: 'https://www.aaaacademia.com/', websiteLabel: 'Visit AAA Academia',
+    summary: 'Web and mobile evidence analysis with clear reporting.',
+    overview: 'Digital forensics is the structured examination of electronic evidence after an incident such as unauthorised access or suspicious online activity. Web forensics looks at browser activity, server logs and session traces. Mobile forensics looks at call logs, messages, app traces and deleted data on smartphones and tablets. In both, evidence is identified, preserved, examined and recorded in a report, so that findings can be explained clearly. AAA Academia teaches these skills in three-month Web Forensic and Mobile Forensic courses, which are training programmes rather than forensic software.',
+    featuresTitle: 'What the subject covers',
+    features: ['Browser and session analysis', 'Server log examination', 'Web evidence collection', 'Mobile data extraction', 'App and storage analysis', 'Deleted data recovery', 'Documentation and reporting'],
+    value: 'Sound evidence handling helps an organisation understand what happened and support its decisions with facts.',
+    useCases: ['Investigating unauthorised access', 'Reconstructing suspicious web activity', 'Examining mobile devices as sources of evidence'],
+  },
+]

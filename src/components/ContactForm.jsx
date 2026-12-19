@@ -33,7 +33,7 @@ export default function ContactForm() {
                     <a href={it.href} target={it.external ? '_blank' : undefined} rel={it.external ? 'noreferrer' : undefined} className="flex items-start gap-3.5 px-5 py-4 transition-colors hover:bg-tint/50">
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><IconComp size={17} /></span>
                       <span className="min-w-0 text-sm text-ink">
-                        <small className="block font-mono text-[10px] uppercase tracking-[.2em] text-slate-400">{it.label}</small>
+                        <small className="block font-mono text-[11px] uppercase tracking-[.2em] text-slate-400">{it.label}</small>
                         <span className="mt-0.5 block leading-relaxed">{it.value}</span>
                       </span>
                     </a>

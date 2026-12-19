@@ -178,12 +178,12 @@ export default function InfraTopology() {
               </g>
             </svg>
 
-            <div className="flex flex-wrap items-center gap-4 px-1.5 pt-3 font-mono text-[10.5px] uppercase tracking-wider text-slate-600">
+            <div className="flex flex-wrap items-center gap-4 px-1.5 pt-3 font-mono text-[11px] uppercase tracking-wider text-slate-600">
               {Object.values(RISK_META).map((rm) => (
                 <span key={rm.label} className="flex items-center gap-1.5"><i className="h-2.5 w-2.5 rounded-sm border-2" style={{ borderColor: rm.stroke }} />{rm.label.replace(' risk', '')}</span>
               ))}
               <span className="ml-auto text-slate-400">Simulated values</span>
-              <button type="button" onClick={() => setFlat((f) => !f)} aria-pressed={flat} className="rounded-md border border-[var(--color-line)] bg-[#f8f7fd] px-2.5 py-1 text-[10px] font-semibold text-brand hover:bg-tint">
+              <button type="button" onClick={() => setFlat((f) => !f)} aria-pressed={flat} className="rounded-md border border-[var(--color-line)] bg-[#f8f7fd] px-2.5 py-1 text-[11px] font-semibold text-brand hover:bg-tint">
                 {flat ? '3D view' : 'Flat view'}
               </button>
             </div>
@@ -192,13 +192,13 @@ export default function InfraTopology() {
           <aside aria-label="Selected component details" className="glass flex min-h-[400px] flex-col rounded-2xl p-6">
             <p className="eyebrow !mb-1">Selected component · {selLayer?.label}</p>
             <h3 className="text-2xl font-bold text-ink">{selected.label}</h3>
-            <span className={`mt-2 self-start rounded px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider ${RISK_META[selMet.risk].chip}`}>{RISK_META[selMet.risk].label}</span>
+            <span className={`mt-2 self-start rounded px-2 py-0.5 font-mono text-[11px] uppercase tracking-wider ${RISK_META[selMet.risk].chip}`}>{RISK_META[selMet.risk].label}</span>
 
             <div className="my-5 grid grid-cols-3 gap-2">
               {[['Latency', `${selMet.lat}ms`], ['Load', `${selMet.load}%`], ['Findings', selMet.find]].map(([k, v]) => (
                 <div key={k} className="rounded-xl border border-[var(--color-line)] bg-[#f6f5fd] px-3 py-2">
                   <b className="block font-mono text-[15px] tabular-nums text-ink">{v}</b>
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-slate-500">{k}</span>
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-slate-500">{k}</span>
                 </div>
               ))}
             </div>

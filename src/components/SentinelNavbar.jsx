@@ -100,7 +100,7 @@ export default function SentinelNavbar() {
         </ul>
 
         <div className="ml-auto flex shrink-0 items-center gap-2.5 xl:ml-0">
-          <a href={viewHref(headerActions.primary.page)} onClick={clickOf(headerActions.primary, closeAll)} className="btn-primary hidden whitespace-nowrap rounded px-4 py-2 text-center text-[11.5px] font-extrabold uppercase leading-none tracking-wider text-white md:block">{headerActions.primary.label}</a>
+          <a href={viewHref(headerActions.primary.page)} onClick={clickOf(headerActions.primary, closeAll)} className="btn-primary shadow-none! hover:transform-none! hidden h-10 items-center whitespace-nowrap rounded-lg px-4 text-[12px] font-bold uppercase tracking-wide text-white md:inline-flex">{headerActions.primary.label}</a>
           {/* THEME TOGGLE temporarily hidden. Replace this comment with <ThemeToggle /> to show it again. */}
           <button className="p-2 text-ink xl:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
             {open ? <X /> : <Menu />}
@@ -131,7 +131,7 @@ export default function SentinelNavbar() {
                 </li>
               ))}
               <li className="pt-3">
-                <a href={viewHref(headerActions.primary.page)} onClick={clickOf(headerActions.primary, closeAll)} className="btn-primary block rounded-md px-4 py-3 text-center font-semibold text-white">{headerActions.primary.label}</a>
+                <a href={viewHref(headerActions.primary.page)} onClick={clickOf(headerActions.primary, closeAll)} className="btn-primary shadow-none! block rounded-md px-4 py-3 text-center font-semibold text-white">{headerActions.primary.label}</a>
               </li>
             </ul>
           </motion.div>

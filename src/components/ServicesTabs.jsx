@@ -46,7 +46,7 @@ export default function ServicesTabs() {
               <motion.div key={cur.id} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: 0.25 }}>
                 <h3 className="text-2xl font-bold text-ink">{cur.title}</h3>
                 <p className="mt-3 max-w-xl leading-relaxed text-slate-600">{cur.desc}</p>
-                <p className="mt-6 font-mono text-[10.5px] uppercase tracking-[.2em] text-slate-400">Audit areas</p>
+                <p className="mt-6 font-mono text-[11px] uppercase tracking-[.2em] text-slate-400">Audit areas</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {cur.areas.map((a) => (
                     <li key={a} className="flex items-center gap-1.5 rounded-full border border-brand/25 bg-brand/10 px-3.5 py-1.5 text-[13px] font-semibold text-ink">

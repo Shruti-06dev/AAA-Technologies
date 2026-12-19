@@ -1,21 +1,18 @@
 import { useEffect, useState } from 'react'
-import { Download, Calendar, Clock, MapPin, Briefcase, Check, X, Rocket, Target, Heart, ShieldCheck, BarChart3, Building2, Camera, Package, TrendingUp, ClipboardCheck, ScrollText } from 'lucide-react'
+import { Download, Calendar, MapPin, Briefcase, Check, X, Rocket, Target, Heart, ShieldCheck, BarChart3, Building2, Camera, TrendingUp, ClipboardCheck, ScrollText } from 'lucide-react'
 import data from '../data/sentinelPages.json'
-import { productSlugs } from '../data/sentinelContent'
-import { openView } from '../hooks/useSentinelView'
 import { SectionHeading, Reveal } from './ui'
 import { Page, ViewLink, wrap, card, HeroArt, CtaBand, RelatedCards } from './PageShell'
 import { resolveExtraView } from './SentinelPages2'
 import LogoCarousel from './LogoCarousel'
+import { ProductDetail, findProduct } from './ProductPages'
 
-// Products pages stay routable even while the Products header menu is commented out in sentinelContent.js.
-const productItems = productSlugs.map(([label, slug]) => ({ label, page: `products/${slug}` }))
 const teamImg = (p) => `/img/team/${p.split('/').pop()}`
 
 function Overview() {
   const tags = ['Banking', 'Insurance', 'Financial Institutions', 'NBFCs', 'Regulatory Bodies', 'Government', 'Municipalities', 'Corporations', 'Payment Gateways', 'Stock Brokers', 'Education', 'Travel and Transport', 'Hospitality', 'Manufacturing', 'Infrastructure', 'Healthcare', 'Information Technology', 'ITeS', 'Ports', 'Power', 'Trading Corporations', 'Entertainment', 'E-Tendering', 'Defense', 'Refineries']
   return (
-    <Page crumbs={[['About Us', 'about/overview'], ['Overview']]} title="Enabling Organizations" lead="To identify issues of Cyber Security & IT Corporate Governance and providing Assessment | Assurance | Accountability | Intelligence Services." art={<HeroArt icon={Building2} kicker="AAA Technologies" items={[['Founded', '2000'], ['CERT-In empanelled', '2005'], ['Listed', 'NSE & BSE']]} />}>
+    <Page crumbs={[['About Us', 'about/overview'], ['Overview']]} title="Enabling Organisations" lead="To identify issues of Cyber Security & IT Corporate Governance and providing Assessment | Assurance | Accountability | Intelligence Services." art={<HeroArt icon={Building2} kicker="AAA Technologies" items={[['Founded', '2000'], ['CERT-In empanelled', '2005'], ['Listed', 'NSE & BSE']]} />}>
       <section className="bg-white py-14"><div className={wrap}>
         <SectionHeading eyebrow="Corporate origins" title={<>Established <span className="text-grad">October 2000.</span></>} sub="AAA Technologies Private Limited was incorporated at Mumbai as a Private Limited Company in October 2000 with a vision of a world where each day is safer and more secure than the one before." />
         <Reveal className="mt-8 grid gap-5 lg:grid-cols-3">
@@ -39,7 +36,7 @@ function Overview() {
         </Reveal>
       </div></section>
       <section className="bg-[#fbfaff] py-10"><div className={wrap}>
-        <p className="mb-4 text-center text-[15px] text-slate-600">As a testimonial to our expertise, regulatory bodies and prominent organizations have chosen to confer unto us empanelment.</p>
+        <p className="mb-4 text-center text-[15px] text-slate-600">As a testimonial to our expertise, regulatory bodies and prominent organisations have chosen to confer unto us empanelment.</p>
       </div><LogoCarousel /></section>
       <RelatedCards eyebrow="Explore About Us" title="More about AAA Technologies" items={[['about/overview','Overview','Who we are and what we do'],['about/vision-mission','Vision & Mission','Our purpose and direction'],['about/milestone','Our Milestones','Our journey since 2000'],['about/awards-achievements','Awards & Achievements','Recognition we have received'],['about/management','Our Management','The people who lead us']].filter((x) => x[0] !== 'about/overview').slice(0, 3).map(([to, title, desc]) => ({ to, title, desc }))} />
       <CtaBand title="Work with AAA Technologies" text="Talk to our CERT-In empanelled team about your audit and assurance needs." to="contact" label="Get Consultation" secondary={['services', 'Our services']} />
@@ -53,7 +50,7 @@ function VisionMission() {
     <Page crumbs={[['About Us', 'about/overview'], ['Vision & Mission']]} title="Vision & Mission" lead="Defining our purpose and charting the course for global leadership in Cyber Security and IT assurance." art={<HeroArt icon={Target} kicker="Assessment · Assurance" items={[['A', 'Assessment'], ['A', 'Assurance'], ['A', 'Accountability']]} />}>
       <section className="bg-white py-14"><div className={wrap}>
         <Reveal className="grid gap-5 lg:grid-cols-2">
-          <div className="glass rounded-2xl p-8"><Rocket className="text-brand" /><h2 className="mt-3 text-2xl font-bold text-ink">Our Vision</h2><p className="mt-2 leading-relaxed text-slate-600">To be the global leader in providing innovative and reliable Information Security, Audit, and Governance services, empowering organizations to thrive in the digital age with absolute confidence.</p></div>
+          <div className="glass rounded-2xl p-8"><Rocket className="text-brand" /><h2 className="mt-3 text-2xl font-bold text-ink">Our Vision</h2><p className="mt-2 leading-relaxed text-slate-600">To be the global leader in providing innovative and reliable Information Security, Audit, and Governance services, empowering organisations to thrive in the digital age with absolute confidence.</p></div>
           <div className="glass rounded-2xl p-8"><Target className="text-brand" /><h2 className="mt-3 text-2xl font-bold text-ink">Our Mission</h2><p className="mt-2 leading-relaxed text-slate-600">We are committed to delivering excellence through specialized professional services that safeguard assets, ensure compliance, and mitigate risks. Our mission is to build trust through integrity, expertise, and continuous innovation.</p></div>
         </Reveal>
         <div className="mt-14"><SectionHeading eyebrow="Core values" title={<>What defines <span className="text-grad">us.</span></>} /></div>
@@ -102,44 +99,6 @@ function Gallery() {
         </div>
       )}
       <RelatedCards eyebrow="Explore About Us" title="More about AAA Technologies" items={[['about/overview','Overview','Who we are and what we do'],['about/vision-mission','Vision & Mission','Our purpose and direction'],['about/milestone','Our Milestones','Our journey since 2000'],['about/awards-achievements','Awards & Achievements','Recognition we have received'],['about/management','Our Management','The people who lead us']].filter((x) => x[0] !== 'about/gallery-events').slice(0, 3).map(([to, title, desc]) => ({ to, title, desc }))} />
-    </Page>
-  )
-}
-
-function Products() {
-  return (
-    <Page crumbs={[['Products']]} title="Products" lead="Our product suite for security testing, firewall intelligence, data protection and digital forensics." art={<HeroArt icon={Package} kicker="Product suite" items={productItems.slice(0, 3).map((p) => [p.label, 'Coming soon'])} />}>
-      <section className="bg-white py-14"><div className={wrap}>
-        <Reveal as="ul" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {productItems.map((p) => (
-            <li key={p.page}>
-              <button onClick={() => openView(p.page)} className="depth-card flex h-full w-full flex-col items-start gap-2 rounded-2xl border border-[var(--color-line)] bg-white p-6 text-left transition-colors hover:bg-tint">
-                <b className="text-xl text-ink">{p.label}</b>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1 text-[12px] font-semibold text-brand"><Clock size={13} /> Coming Soon</span>
-              </button>
-            </li>
-          ))}
-        </Reveal>
-      </div></section>
-      <CtaBand title="Be among the first to hear about our products" text="Talk to our team about what is coming." to="contact" label="Contact Us" />
-    </Page>
-  )
-}
-
-function Product({ view }) {
-  const p = productItems.find((i) => i.page === view)
-  return (
-    <Page crumbs={[['Products', 'products'], [p.label]]} title={p.label} art={<HeroArt icon={Package} kicker="Product" items={[[p.label, 'Coming soon']]} />}>
-      <section className="bg-white py-14"><div className={wrap}>
-        <div className="glass mx-auto max-w-2xl rounded-2xl p-10 text-center">
-          <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-4 py-1.5 text-sm font-semibold text-brand"><Clock size={15} /> Coming Soon</span>
-          <p className="mt-4 text-slate-600">{p.label} will be available here shortly. Talk to our team to be among the first to hear about it.</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <button onClick={() => openView('products')} className="btn-ghost rounded-lg bg-white px-5 py-3 text-sm font-bold">All Products</button>
-            <button onClick={() => openView('contact')} className="btn-primary rounded-lg px-5 py-3 text-sm font-bold text-white">Contact Us</button>
-          </div>
-        </div>
-      </div></section>
     </Page>
   )
 }
@@ -288,8 +247,9 @@ function Careers() {
 }
 
 export default function SentinelViews({ view }) {
-  const base = { 'about/overview': Overview, 'about/vision-mission': VisionMission, 'about/gallery-events': Gallery, products: Products, 'investors/relations': InvestorRelations, 'investors/board': Board, 'investors/committees': Committees, 'investors/grievances': Grievances, careers: Careers }
-  if (view.startsWith('products/') && productItems.some((i) => i.page === view)) return <Product view={view} />
+  const base = { 'about/overview': Overview, 'about/vision-mission': VisionMission, 'about/gallery-events': Gallery, 'investors/relations': InvestorRelations, 'investors/board': Board, 'investors/committees': Committees, 'investors/grievances': Grievances, careers: Careers }
+  const product = findProduct(view)
+  if (product) return <ProductDetail product={product} />
   const V = base[view]
   return V ? <V /> : resolveExtraView(view)
 }

@@ -28,7 +28,7 @@ export default function ContactSection() {
               <li key={k}>
                 <a href={h} target={k === 'Office' ? '_blank' : undefined} rel="noreferrer" className="flex items-start gap-4 px-5 py-4 transition-colors hover:bg-white/5">
                   <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-white/10 text-indigo-100"><I size={17} aria-hidden="true" /></span>
-                  <span className="min-w-0"><span className="block font-mono text-[10.5px] uppercase tracking-[.2em] text-indigo-200/70">{k}</span><span className="mt-0.5 block break-words text-sm leading-relaxed text-white">{v}</span></span>
+                  <span className="min-w-0"><span className="block font-mono text-[11px] uppercase tracking-[.2em] text-indigo-200/70">{k}</span><span className="mt-0.5 block break-words text-sm leading-relaxed text-white">{v}</span></span>
                 </a>
               </li>
             ))}

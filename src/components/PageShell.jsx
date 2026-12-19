@@ -44,11 +44,6 @@ export function Page({ crumbs = [], title, lead, art, children }) {
         </div>
       </section>
       {children}
-      <section className="bg-white pb-16">
-        <div className={wrap}>
-          <a href="/" onClick={(e) => { e.preventDefault(); openView(null) }} className="btn-ghost inline-block rounded-lg bg-white px-5 py-3 text-sm font-bold">← Back to AAA Sentinel</a>
-        </div>
-      </section>
     </>
   )
 }
@@ -61,7 +56,7 @@ export function HeroArt({ icon: Icon, kicker, items = [] }) {
       <div className="absolute right-2 top-0 w-[88%] -rotate-3 rounded-2xl border border-[var(--color-line)] bg-white/70 p-5 shadow-[0_24px_50px_-28px_rgba(53,38,143,.55)] backdrop-blur floaty z-0">
         <div className="flex items-center gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand text-white"><Icon size={22} /></span>
-          <span className="font-mono text-[10.5px] uppercase tracking-[.18em] text-brand">{kicker}</span>
+          <span className="font-mono text-[11px] uppercase tracking-[.18em] text-brand">{kicker}</span>
         </div>
         <ul className="mt-4 space-y-2">
           {items.slice(0, 4).map(([k, v], n) => (
@@ -102,7 +97,7 @@ export function RelatedCards({ eyebrow = 'Related', title, items }) {
       <ul className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((it) => (
           <li key={it.to}><ViewLink to={it.to} className="depth-card group flex h-full flex-col gap-2 rounded-2xl border border-[var(--color-line)] bg-white p-6 transition-all hover:-translate-y-1 hover:border-brand/40">
-            {it.kicker && <span className="font-mono text-[10.5px] uppercase tracking-[.18em] text-brand">{it.kicker}</span>}
+            {it.kicker && <span className="font-mono text-[11px] uppercase tracking-[.18em] text-brand">{it.kicker}</span>}
             <b className="text-lg text-ink">{it.title}</b>
             {it.desc && <span className="text-[14px] leading-relaxed text-slate-600">{it.desc}</span>}
             <span className="mt-auto flex items-center gap-1 pt-2 text-sm font-bold text-brand">Open <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" /></span>

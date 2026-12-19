@@ -98,7 +98,7 @@ export default function SentinelHero() {
               <div key={c.label} style={{ transform: `translate3d(${tilt.nx * c.depth}px, ${tilt.ny * c.depth * 0.7}px, 0)` }}
                 className={`glass pointer-events-none absolute z-10 hidden items-center gap-2.5 rounded-xl px-3.5 py-2.5 transition-transform duration-300 lg:flex ${c.cls}`}>
                 <span className={`flex h-7 w-7 items-center justify-center rounded-lg ${c.bg}`}><IconComp size={15} /></span>
-                <span><small className="block font-mono text-[9.5px] uppercase tracking-wider text-slate-500">{c.label}</small><b className="text-xs font-bold text-ink">{c.value}</b></span>
+                <span><small className="block font-mono text-[11px] uppercase tracking-wider text-slate-500">{c.label}</small><b className="text-xs font-bold text-ink">{c.value}</b></span>
               </div>
             )
           })}
@@ -107,24 +107,24 @@ export default function SentinelHero() {
             className="glass overflow-hidden rounded-2xl transition-transform duration-300 ease-out" aria-label="Simulated security operations console">
             <div className="flex items-center justify-between border-b border-[var(--color-line)] bg-[#f8f7fd] px-4 py-2.5">
               <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[.14em] text-brand"><Activity size={13} /> Security operations console</span>
-              <span className="flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-leaf"><i className="pulse-dot h-1.5 w-1.5 rounded-full bg-leaf" /> Simulation</span>
+              <span className="flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-leaf"><i className="pulse-dot h-1.5 w-1.5 rounded-full bg-leaf" /> Simulation</span>
             </div>
 
             <div className="grid md:grid-cols-2">
               <div className="relative aspect-square max-h-[320px] min-h-[250px] w-full bg-[#0b0828]">
                 <Globe className="absolute inset-0 h-full w-full" onAttack={onAttack} />
-                <div className="absolute bottom-2 left-3.5 flex gap-3.5 font-mono text-[10px] uppercase tracking-wider text-indigo-100/80">
+                <div className="absolute bottom-2 left-3.5 flex gap-3.5 font-mono text-[11px] uppercase tracking-wider text-indigo-100/80">
                   <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-rose-400" />Attempt</span>
                   <span className="flex items-center gap-1.5"><i className="h-1.5 w-1.5 rounded-full bg-emerald-400" />Protected hub</span>
                 </div>
               </div>
               <div className="flex flex-col border-t border-[var(--color-line)] md:border-l md:border-t-0">
-                <p className="px-4 pt-3 font-mono text-[10px] uppercase tracking-[.2em] text-slate-500">Sample event stream</p>
+                <p className="px-4 pt-3 font-mono text-[11px] uppercase tracking-[.2em] text-slate-500">Sample event stream</p>
                 <ul className="flex h-[284px] flex-col gap-1.5 overflow-hidden px-3 py-2" aria-live="off">
                   {events.map((e) => (
                     <li key={e.id} className="grid h-[50px] shrink-0 grid-cols-[1fr_auto] grid-rows-2 gap-x-2 overflow-hidden rounded-lg border border-[var(--color-line)] bg-[#faf9ff] px-2.5 py-1.5">
-                      <span className="truncate font-mono text-[10px] text-slate-500">{e.time} · {e.origin}</span>
-                      <span className={`rounded px-1.5 py-0.5 font-mono text-[9.5px] uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span>
+                      <span className="truncate font-mono text-[11px] text-slate-500">{e.time} · {e.origin}</span>
+                      <span className={`rounded px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-wider ${sevCls[e.sev]}`}>{e.sev}</span>
                       <span title={`${e.msg} → ${e.action}`} className="col-span-2 truncate text-xs font-medium text-ink">{e.msg}</span>
                     </li>
                   ))}
@@ -134,11 +134,11 @@ export default function SentinelHero() {
 
             <div className="grid grid-cols-[repeat(3,auto)_1fr] items-center gap-5 border-t border-[var(--color-line)] px-4 py-2.5">
               {[['Events analysed', total], ['Blocked', blocked], ['Flagged', flagged]].map(([k, v]) => (
-                <div key={k}><b className="block min-w-[3ch] font-mono text-lg tabular-nums text-ink">{v}</b><span className="font-mono text-[9px] uppercase tracking-wider text-slate-500">{k}</span></div>
+                <div key={k}><b className="block min-w-[3ch] font-mono text-lg tabular-nums text-ink">{v}</b><span className="font-mono text-[11px] uppercase tracking-wider text-slate-500">{k}</span></div>
               ))}
               <Spark data={series} />
             </div>
-            <p className="border-t border-[var(--color-line)] bg-[#faf9ff] px-4 py-1.5 text-center font-mono text-[10px] text-slate-500">
+            <p className="border-t border-[var(--color-line)] bg-[#faf9ff] px-4 py-1.5 text-center font-mono text-[11px] text-slate-500">
               Illustrative simulated events. Not real customer data. · {clock} IST (local)
             </p>
           </div>
