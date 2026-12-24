@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Mr. Santosh Kumar Pandey",
+    "role": "Whole Time Director",
+    "image": "/img/team/santosh-kumar-pandey.jpg",
+    "experience": "Mr. Santosh Kumar Pandey is a seasoned business leader with over 26 years of experience in corporate management and technology innovation. Founder of a prominent GPS and IoT solutions firm, driving geospatial and industrial automation frameworks.",
+    "qualifications": "Certifications & Expertise: Certified in CISA, ISO 27001:22 Certified Lead Auditor, ISO 42001:23, CEH, CHFI, C)DFE & C)NFE.",
+    "bullets": [
+      "Emphasizes strategic IoT / Drone-based software and hardware project management.",
+      "Aligns core technical offerings with mission-critical client objectives.",
+      "Committed to operational excellence and sustainable business growth.",
+      "Successful execution of complex, large-scale digital transformation projects."
+    ]
+  },
+  {
+    "name": "Mr. Ravi Naidu",
+    "role": "Chief Operating Officer (COO)",
+    "image": "/img/team/ravi-naidu.jpg",
+    "experience": "Mr. Ravi Naidu plays a key leadership role in overseeing organizational operations, driving business efficiency and ensuring seamless coordination across various business functions.",
+    "qualifications": "",
+    "bullets": [
+      "Focuses on operational excellence and process optimization.",
+      "Strengthens cross-functional team coordination.",
+      "Supports strategic planning and business execution.",
+      "Drives organizational efficiency and sustainable growth."
+    ]
+  },
+  {
+    "name": "Mr. Rahul Verma",
+    "role": "Vice President",
+    "image": "/img/team/rahul-verma.jpg",
+    "experience": "Mr. Rahul Verma contributes to the organization's strategic leadership, business planning and execution of key initiatives, supporting overall business development and organizational objectives.",
+    "qualifications": "",
+    "bullets": [
+      "Supports strategic business planning and execution.",
+      "Focuses on organizational development and growth.",
+      "Encourages collaboration across business functions.",
+      "Contributes to achieving long-term business objectives."
+    ]
+  },
+  {
+    "name": "Mr. Sanjeet Mishra",
+    "role": "Chief Information Security Officer (CISO)",
+    "image": "/img/team/sanjeet-mishra.jpg",
+    "experience": "Mr. Sanjeet Mishra leads the organization's information security leadership function, focusing on strengthening cybersecurity practices, managing security risks and supporting a resilient digital environment.",
+    "qualifications": "",
+    "bullets": [
+      "Focuses on information security and risk management.",
+      "Strengthens cybersecurity governance and compliance.",
+      "Supports security strategy and risk mitigation.",
+      "Promotes a secure and resilient technology environment."
+    ]
+  },
+  {
+    "name": "Mr. Samiran Chanda",
+    "role": "Business Head – PAN India",
+    "image": "/img/team/samiran-chanda.jpg",
+    "experience": "Mr. Samiran Chanda leads nationwide business functions, focusing on business development, market expansion and strengthening organizational presence across India.",
+    "qualifications": "",
+    "bullets": [
+      "Drives nationwide business development initiatives.",
+      "Focuses on market expansion and business opportunities.",
+      "Strengthens client relationships and partnerships.",
+      "Supports business growth across PAN India operations."
+    ]
+  }
+]

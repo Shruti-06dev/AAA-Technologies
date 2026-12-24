@@ -30,11 +30,17 @@ export function useEnquiryForm(initial, { prefix, toPayload = (f) => f, serviceO
     setF(next); setStatus(null)
     if (errors[k]) setErr(k, check(next)[k])
   }
-  const onBlur = (k) => () => { if (String(f[k]).trim()) setErr(k, check(f)[k]) }
+  const onBlur = (k) => () => {
+    const raw = f[k]
+    const cleaned = k === 'phone' ? normalizePhone(raw) : typeof raw === 'string' && k !== 'service' ? raw.trim() : raw
+    const next = cleaned !== raw ? { ...f, [k]: cleaned } : f
+    if (cleaned !== raw) setF(next)
+    setErr(k, check(next)[k])
+  }
 
-  // Props to spread on the control for field k. Error element id: `${id}-err`.
+  // Props to spread on the control for field k. Phone keeps extra DOM length so pasted +91 numbers can be normalized.
   const field = (k) => ({
-    id: `${prefix}-${k}`, name: k, maxLength: LIMITS[k], value: f[k], onChange: onChange(k), onBlur: onBlur(k),
+    id: `${prefix}-${k}`, name: k, maxLength: k === 'phone' ? 16 : LIMITS[k], value: f[k], onChange: onChange(k), onBlur: onBlur(k),
     'aria-invalid': !!errors[k], 'aria-describedby': errors[k] ? `${prefix}-${k}-err` : undefined,
   })
   const errorId = (k) => `${prefix}-${k}-err`
@@ -45,7 +51,12 @@ export function useEnquiryForm(initial, { prefix, toPayload = (f) => f, serviceO
     const errs = check(f)
     setErrors(errs); setStatus(null)
     const first = Object.keys(errs)[0]
-    if (first) { document.getElementById(`${prefix}-${first}`)?.focus(); return }
+    if (first) {
+      const el = document.getElementById(`${prefix}-${first}`)
+      el?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      el?.focus({ preventScroll: true })
+      return
+    }
     inFlight.current = true; setBusy(true)
     const res = await sendEnquiry(toPayload(f))
     inFlight.current = false; setBusy(false); setStatus(res)

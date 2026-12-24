@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
-import { scrollToId } from '../components/ui'
-import { openView } from './useSentinelView'
+import { scrollToId } from '../components/common/ui'
+import { openView } from './useRouter'
 
 const EVENT = 'sentinel:select-tab'
 

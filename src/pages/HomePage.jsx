@@ -1,51 +1,61 @@
-import Navbar from '../components/Navbar'
-import Hero from '../components/Hero'
-import TrustStrip from '../components/TrustStrip'
-import LogoCarousel from '../components/LogoCarousel'
-import WhatWeDo from '../components/WhatWeDo'
-import ThreatMap from '../components/ThreatMap'
-import AuditReport from '../components/AuditReport'
-import StickyCta from '../components/StickyCta'
-import Process from '../components/Process'
-import CaseHighlights from '../components/CaseHighlights'
-import InvestorStrip from '../components/InvestorStrip'
-import TrackRecord from '../components/TrackRecord'
-import ContactSection from '../components/ContactSection'
-import Journey from '../components/Journey'
-import Industries from '../components/Industries'
-import Testimonials from '../components/Testimonials'
-import Awards from '../components/Awards'
-import Leadership from '../components/Leadership'
-import Footer from '../components/Footer'
-
-import { useForceLight } from '../hooks/useTheme'
+import PageRouter from './CorporatePages'
+import { useView } from '../hooks/useRouter'
+import Navbar from '../components/layout/Navbar'
+import NewsTicker from '../components/layout/NewsTicker'
+import Hero from '../components/sections/Hero'
+import TrustStrip from '../components/sections/TrustStrip'
+import InfraTopology from '../components/sections/InfraTopology'
+import LivePosture from '../components/sections/LivePosture'
+import ServicesTabs from '../components/sections/ServicesTabs'
+import AcademiaTab from '../components/layout/AcademiaTab'
+import Industries from '../components/sections/Industries'
+import ProcessStepper from '../components/sections/ProcessStepper'
+import AuditReport from '../components/sections/AuditReport'
+import CaseHighlights from '../components/sections/CaseHighlights'
+import LogoCarousel from '../components/common/LogoCarousel'
+import Testimonials from '../components/sections/Testimonials'
+import AwardsHall from '../components/sections/AwardsHall'
+// Temporarily hidden from the homepage; /about/management and /investors/board still use LeaderCards from LeadershipReel.jsx.
+// import LeadershipReel from '../components/sections/LeadershipReel'
+import InvestorStrip from '../components/sections/InvestorStrip'
+import ContactForm from '../components/sections/ContactForm'
+import { sentinelCredentials } from '../data/siteContent'
+import Journey from '../components/sections/Journey'
+import Footer from '../components/layout/Footer'
+import StickyCta from '../components/layout/StickyCta'
+import { useApplyTheme } from '../hooks/useTheme'
 
 export default function HomePage() {
-  useForceLight() // TEMPORARY: root homepage stays in light mode. Remove this line to restore dark mode here.
+  useApplyTheme()
+  const view = useView()
   return (
     <>
-      <a href="#services" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main">
+        {view ? <PageRouter view={view} /> : <>
+        <NewsTicker />
         <Hero />
-        <TrustStrip />
-        <LogoCarousel />
-        <WhatWeDo />
-        <ThreatMap />
-        <Process />
+        <TrustStrip items={sentinelCredentials} />
+        <InfraTopology />
+        <LivePosture />
+        <ServicesTabs />
+        <ProcessStepper />
         <AuditReport />
         <CaseHighlights />
-        <TrackRecord />
-        <ContactSection />
-        <Journey />
+            <Journey />
+        <LogoCarousel />
         <Industries />
         <Testimonials />
-        <Awards />
-        <Leadership />
-        <InvestorStrip />
+        <AwardsHall />
+        {/* <LeadershipReel /> */}
+        <InvestorStrip light />
+        <ContactForm />
+        </>}
       </main>
-      <Footer />
-      <StickyCta />
+      <Footer route="/sentinel" />
+      <StickyCta route="/sentinel" />
+      <AcademiaTab />
     </>
   )
 }

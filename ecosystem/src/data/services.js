@@ -66,7 +66,7 @@ export const credentials = [
   { k: 'Certification', v: 'ISO 27001:2022', d: 'Information security management.' },
   { k: 'Certification', v: 'ISO 9001:2015', d: 'Quality management.' },
   { k: 'Certification', v: 'ISO 20000-1:2018', d: 'IT service management.' },
-  { k: 'Maturity', v: 'CMMI Level 3', d: 'Process maturity appraisal.' },
+  { k: 'Maturity', v: 'CMMI Level 5', d: 'Process maturity appraisal.' },
   { k: 'Listing', v: 'NSE and BSE main boards', d: 'Trading on both exchanges since 28 November 2022.' },
 ]
 

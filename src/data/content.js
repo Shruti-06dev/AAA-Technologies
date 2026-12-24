@@ -5,7 +5,7 @@ export const company = {
   name: 'AAA Technologies',
   legal: 'AAA Technologies Limited',
   website: 'https://www.aaatechnologies.co.in/',
-  description: "India's NSE/BSE-listed firm focused on IT Systems Audit, Cyber Security Audit, IT Governance and Compliance.",
+  description: "A global NSE/BSE-listed firm focused on IT Systems Audit, Cyber Security Audit, IT Governance and Compliance.",
   address: '278-280, F Wing, Solaris 1, Saki Vihar Road, Opp. L&T Gate No.6, Andheri East, Mumbai, Maharashtra 400072',
   phone: '+91 22 2857 3815',
   phoneHref: 'tel:+912228573815',
@@ -25,12 +25,12 @@ export const navLinks = [
 ]
 
 // TODO(AAA): confirm these figures with the company. They are used everywhere so the page never contradicts itself.
-// Founded 2000 (see journey) => 26 years in 2026, so "25+" and "26" agree.
-export const facts = { founded: 2000, yearsPlus: 25, yearsExact: 26, organisations: 635, industries: 12 }
+// Founded 2000 (see journey). The site quotes the company age as "25+ years" throughout.
+export const facts = { founded: 2000, yearsPlus: 25, organisations: 120, industries: 12 }
 
 export const hero = {
   pill: 'CERT-In Empanelled Since 2005',
-  lead: `We have protected ${facts.organisations}+ organisations across ${facts.industries}+ industries for over ${facts.yearsPlus} years. Listed on NSE and BSE. Certified to ISO 9001:2015, ISO 20000-1:2018, ISO 27001:2022 and CMMI Level 3.`,
+  lead: `We have protected ${facts.organisations}+ organisations across ${facts.industries}+ industries for ${facts.yearsPlus}+ years. Listed on NSE and BSE. Certified to ISO 9001:2015, ISO 20000-1:2018, ISO 27001:2022 and CMMI Level 5.`,
 }
 
 export const clients = ['sbi', 'bank-of-baroda', 'bank-of-india', 'bank-of-maharashtra', 'union-bank', 'central-bank-of-india', 'canra-bank', 'federal-bank', 'lic', 'nic', 'CCA', 'eesl', 'chips', 'ggem', 'tnega']
@@ -82,14 +82,7 @@ export const awards = [
   { year: '2020', title: 'Most Trusted Company', desc: 'Named Most Trusted Cyber Security Auditing and Consulting firm.', img: 'RC3.png' },
 ]
 
-export const leaders = [
-  { name: 'Mr. Santosh Kumar Pandey', role: 'Whole Time Director', img: 'santosh-kumar-pandey.jpg' },
-  { name: 'Mr. Karan Sharma', role: 'Executive Director', img: 'karan-sharma.jpg' },
-  { name: 'Ms. Jyoti Torani', role: 'Independent Director', img: 'jyoti-trani.jpg' },
-  { name: 'Mr. Ashok Kumar Chordia', role: 'Promoter Non Executive Director', img: 'ashok-kumar-chordia.jpg' },
-  { name: 'Mr. Premendra Singh Rajput', role: 'Independent Director', img: 'premendra-singh-rajput.jpg' },
-  { name: 'Mr. Prateek Bhansali', role: 'Independent Director', img: 'prateek-bhansali.jpg' },
-]
+export { default as leaders } from './leaders.json'
 
 // DEMO: simulated hero console
 export const severity = {
@@ -132,7 +125,7 @@ export const credentials = [
   { icon: 'FileCheck2', label: 'ISO 27001:2022', sub: 'Information security' },
   { icon: 'ClipboardCheck', label: 'ISO 9001:2015', sub: 'Quality management' },
   { icon: 'Settings2', label: 'ISO 20000-1:2018', sub: 'IT service management' },
-  { icon: 'Network', label: 'CMMI Level 3', sub: 'Process maturity' },
+  { icon: 'Network', label: 'CMMI Level 5', sub: 'Process maturity' },
   { icon: 'Landmark', label: 'NSE & BSE Listed', sub: 'Main boards' },
 ]
 
