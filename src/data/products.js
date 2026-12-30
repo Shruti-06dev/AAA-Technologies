@@ -1,10 +1,11 @@
 // The six products: header dropdown and detail pages (/products/<slug>).
 // `summary` is the line under the page title. Everything else appears on the detail page and comes from the
 // product's own official documentation, the local DPDP Compliance page, or the AAA Academia course pages.
-// Without a `logo`, `icon` is shown instead.
+// Without a `logo`, `icon` is shown instead. `videoId` is the YouTube ID; without it no video section is shown.
 export const products = [
   {
     slug: 'aquilax', name: 'AquilaX', tag: 'Application security', logo: '/images/products/aquilax.png',
+    videoId: 'jrAe_0P2h-A',
     summary: 'Finds and helps fix security flaws across code, dependencies, containers and web apps.',
     heroStats: [['Scanners', '15 parallel'], ['Exports', 'SARIF · PDF · SBOM'], ['Deployment', 'Cloud · On-Prem']],
     overview: 'AquilaX is an application and cloud security platform that runs 15 specialised scanners in parallel across source code, open-source packages, secrets, containers, Infrastructure as Code (IaC), API definitions and running web apps. Duplicate findings are merged into a single view and prioritised with AI-assisted review, so teams catch real risks early—inside pull requests, CI/CD pipelines or scheduled scans—without drowning in noise.',
@@ -42,6 +43,7 @@ export const products = [
   },
   {
     slug: 'onefirewall', name: 'OneFirewall', tag: 'Threat intelligence', logo: '/images/products/onefirewall.webp',
+    videoId: 'PE6reku3QXc',
     summary: 'Shared threat intelligence that turns alliance data into automated blocking rules.',
     heroStats: [['Scoring', '0–1000 Crime Score'], ['Standards', 'STIX / TAXII 2.1'], ['Deployment', 'On-Prem VM · Agent']],
     overview: 'OneFirewall turns threat intelligence crowd-sourced from an alliance of member organisations (290+ members) into automated blocking rules across security tools a business already owns. Malicious indicators—IPs, domains, URLs and hashes—are validated across independent members, scored from 0 to 1000 and mapped to MITRE ATT&CK, then pushed directly to firewalls, IPS, WAF and SIEM platforms without replacing existing infrastructure.',
@@ -78,6 +80,7 @@ export const products = [
   },
   {
     slug: 'vulnixo', name: 'Vulnixo', tag: 'Offensive security', logo: '/images/products/vulnix0.webp',
+    videoId: '8WqIm1N4swE',
     summary: 'Continuous attack surface management and automated, proof-based penetration testing.',
     heroStats: [['Focus', 'ASM & Auto Pentest'], ['Verification', 'Proof-based findings'], ['Access', 'Policy-controlled API']],
     overview: 'Vulnixo (written “Vulnix0” by its publisher) is an AI-driven offensive security platform built by Velocity Lab (OneFirewall Alliance) with AquilaX Security as technology partner. It continuously discovers an organisation’s external-facing assets, runs safe, policy-controlled penetration tests and dynamic web testing with explicit request/response proof, and cross-checks assets against global threat and leak intelligence.',
@@ -115,6 +118,7 @@ export const products = [
   },
   {
     slug: 'wap', name: 'WAP', tag: 'Web protection', logo: '/images/products/wap.svg',
+    videoId: 'GZ-dQHe2jEA',
     summary: 'A smart web firewall and API protection proxy that stops attacks before they hit your server.',
     heroStats: [['Engine', 'ModSecurity + CRS'], ['Activation', 'DNS reverse proxy'], ['Deployment', 'Hosted · On-Premise']],
     overview: 'WAP (Web Application Protection) is a web application firewall and API protection reverse proxy from OneFirewall Alliance that inspects every request before it reaches the origin server. Activated with a DNS change and available hosted or on-premises, it pairs OneFirewall threat intelligence with the OWASP Core Rule Set on ModSecurity to block common web attacks, abusive bots and unauthorised API requests.',
@@ -152,6 +156,7 @@ export const products = [
   },
   {
     slug: 'dpdp-tool', name: 'DPDP Tool', tag: 'Data protection', icon: 'FileLock2',
+    videoId: 'erlMlnL27mo',
     summary: "Supports end-to-end readiness under India's Digital Personal Data Protection Act, 2023.",
     heroStats: [['Regulation', 'DPDP Act, 2023'], ['Coverage', 'End-to-end readiness'], ['Approach', 'Assessment + Roadmap']],
     overview: 'The DPDP Tool addresses the obligations that India’s Digital Personal Data Protection Act, 2023 places on organisations handling personal data—including lawfulness, valid consent, purpose limitation, data minimisation, accuracy, storage limitation and accountability. Backed by AAA Technologies’ compliance framework, it guides organisations from initial gap assessment and data mapping through ongoing privacy governance.',

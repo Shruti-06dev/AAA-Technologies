@@ -5,6 +5,14 @@ export const company = {
   name: 'AAA Technologies',
   legal: 'AAA Technologies Limited',
   website: 'https://www.aaatechnologies.co.in/',
+  // Shown as footer icons; `id` picks the icon in Footer.jsx.
+  socials: [
+    { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/company/aaa-technologies-pvt-ltd-' },
+    { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/aaatechnologies' },
+    { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/aaatechnologiesltd/' },
+    { id: 'x', label: 'X', url: 'https://x.com/technologiesaaa' },
+    { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@AAATechnologiesLtd' },
+  ],
   description: "A global NSE/BSE-listed firm focused on IT Systems Audit, Cyber Security Audit, IT Governance and Compliance.",
   address: '278-280, F Wing, Solaris 1, Saki Vihar Road, Opp. L&T Gate No.6, Andheri East, Mumbai, Maharashtra 400072',
   phone: '+91 22 2857 3815',

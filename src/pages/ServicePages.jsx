@@ -294,7 +294,7 @@ const offices = [
 ]
 const mapQuery = (a) => encodeURIComponent(a.replace(/\.$/, ''))
 
-// Left column of the contact page: compact 2-up direct contact, interactive Mumbai/Noida office cards, and synced map.
+// Left column of the contact page: direct contact (phone & email), Mumbai/Noida address cards, and tabbed office map.
 function ContactInfo({ activeOffice, onSelectOffice }) {
   const direct = [
     { icon: Phone, label: 'Phone', value: '+91 22 2857 3815 / 16', href: company.phoneHref },

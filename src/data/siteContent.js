@@ -1,6 +1,4 @@
-// Content for the /sentinel page, taken from:
-//  - the main site (http://localhost:5173): header, dropdown pages, hero, USPs, services
-//  - AAA-Technologies-Portal.html: Expertise, AI Assurance and Engagement Models
+// Main site data: header dropdowns, hero copy, USPs, services, expertise, AI assurance, and engagement models.
 import { services } from './content'
 import { products } from './products'
 
@@ -19,7 +17,7 @@ export const headerActions = {
   primary: { label: 'Get Consultation', page: 'contact' },
 }
 
-// Verified updates shown in the slim homepage scrolling ticker (components/NewsTicker.jsx).
+// Verified updates shown in the slim homepage scrolling ticker (components/layout/NewsTicker.jsx).
 export const latestUpdates = [
   { tag: 'New', prefix: 'Empanelled with ', highlight: 'NICSI', suffix: ' as a security-audit vendor (2026–2029)', page: 'expertise/vapt' },
   { tag: 'Update', prefix: 'Appraised at ', highlight: 'CMMI Level 5', suffix: ' for process maturity', page: 'about/overview' },
@@ -171,8 +169,7 @@ export const engagementStart = [
   ['Kickoff', 'Work begins with agreed SLAs.'],
 ]
 
-// Service pages: overview, scope, audience and deliverables from the portal HTML; the longer prose and lists come from
-// sentinelPages2.json (extracted from the main site's service pages).
+// Service detail page content (overview, scope, deliverables) paired with servicesData.json.
 export const serviceDetails = {
   'it-security-audit': { related: 'grc', img: '/images/it-security-914.jpg', o: 'A thorough examination of how your organisation protects its information assets, across people, process and technology. You get a clear picture of weak points and a prioritised, practical plan to fix them.', scope: ['Information security policy and procedure review', 'Access control and identity management', 'Network, server and database security', 'Physical and environmental security', 'Incident management and logging'], who: ['Banks, NBFCs and co-operative banks', 'Government departments and PSUs', 'Listed companies and their boards'], del: ['Audit report with risk ratings', 'Management action plan', 'Compliance certificate on closure'] },
   'it-assurance-compliance': { related: 'grc', img: '/images/it-assurance-hero.png', o: 'Independent assurance that your IT meets the rules set by regulators such as RBI, SEBI and IRDAI, so there are no last-minute scrambles before a regulatory audit.', scope: ['RBI IT and cyber security directions', 'SEBI CSCRF and system audits for brokers and intermediaries', 'IRDAI information and cyber security guidelines', 'Stock exchange and depository audits', 'Compliance gap remediation tracking'], who: ['Banks, NBFCs and payment entities', 'Stock brokers, depository participants and AMCs', 'Insurers and intermediaries'], del: ['Regulator-format audit report', 'Compliance gap register', 'Board-level summary'] },

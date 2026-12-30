@@ -48,8 +48,7 @@ export function Page({ crumbs = [], title, lead, art, children }) {
   )
 }
 
-// Decorative hero illustration in the Sentinel style: a stack of floating, tilted glass cards.
-// `items` are [label, value] pairs taken from the page's own content; `icon` is a lucide component.
+// Decorative hero artwork: stacked tilted glass cards showing page highlights (`items`) and an icon.
 export function HeroArt({ icon: Icon, kicker, items = [] }) {
   return (
     <div className="relative isolate hidden h-[230px] lg:block" aria-hidden="true">
