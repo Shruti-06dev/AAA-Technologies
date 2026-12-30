@@ -12,7 +12,7 @@ export const company = {
   social: {
     linkedin: 'https://www.linkedin.com/company/aaa-technologies-pvt-ltd-',
     facebook: 'https://www.facebook.com/aaatechnologies',
-    instagram: 'https://www.instagram.com/technologiesaaa',
+    instagram: 'https://www.instagram.com/aaatechnologiesltd/',
     x: 'https://x.com/technologiesaaa',
   },
 }

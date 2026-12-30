@@ -3,8 +3,35 @@ import { sentinelServices, serviceSlugs } from '../../data/siteContent'
 import { openView, viewHref } from '../../hooks/useRouter'
 import { Logo, scrollToId, navigateTo } from '../common/ui'
 
-// Footer content as on the main site (aaawebsite Navigation.tsx Footer).
+// Inner-page links shown in the footer's Company column.
 const companyLinks = [['About Us', 'about/overview'], ['Blog', 'blog'], ['Events & News', 'about/gallery-events'], ['Investor Relations', 'investors/relations'], ['Careers', 'careers'], ['Contact Us', 'contact']]
+
+// Brand marks on a 24x24 grid (lucide-react has no brand icons).
+const socialIcons = {
+  linkedin: 'M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45z',
+  facebook: 'M24 12.07C24 5.45 18.63.07 12 .07S0 5.45 0 12.07c0 5.99 4.39 10.95 10.12 11.85v-8.38H7.08v-3.47h3.04V9.43c0-3.01 1.8-4.67 4.53-4.67 1.31 0 2.69.23 2.69.23v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.26h3.33l-.53 3.47h-2.8v8.38C19.61 23.02 24 18.06 24 12.07z',
+  instagram: 'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z',
+  x: 'M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z',
+  youtube: 'M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z',
+}
+
+// Renders social media icon links in the footer from company.socials (data/content.js).
+function SocialLinks({ light }) {
+  const cls = light
+    ? 'border-[var(--color-line)] bg-white text-[#35268F] hover:border-[#5240e0] hover:bg-[#5240e0] hover:text-white'
+    : 'border-white/15 text-indigo-100/80 hover:border-white hover:bg-white hover:text-[#120b30]'
+  return (
+    <ul aria-label="Follow us on social media" className="mt-5 flex flex-wrap gap-2.5">
+      {company.socials.map((s) => (
+        <li key={s.id}>
+          <a href={s.url} target="_blank" rel="noreferrer" aria-label={`${company.name} on ${s.label} (opens in a new tab)`} title={s.label} className={`grid h-10 w-10 place-items-center rounded-full border transition-colors ${cls}`}>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d={socialIcons[s.id]} /></svg>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
 
 export default function Footer({ route = '/' }) {
   const isSentinel = route === '/sentinel'
@@ -22,6 +49,7 @@ export default function Footer({ route = '/' }) {
           {isSentinel && <p className="mt-3 font-mono text-[11px] font-semibold uppercase tracking-[.16em] text-[#5240e0]">Assessment · Assurance · Accountability · Intelligence</p>}
           <p className="mt-4 max-w-xs text-sm leading-relaxed">{isSentinel ? "A global CERT-In empanelled Cyber Security audit and IT assurance company. Securing cyber assets worldwide since 2000." : company.description}</p>
           {isSentinel && <ul className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">{['CERT-In', 'ISO 27001', 'NSE & BSE'].map((b) => <li key={b} className="rounded border border-[var(--color-line)] bg-white px-2.5 py-1 text-[#35268F]">{b}</li>)}</ul>}
+          <SocialLinks light={isSentinel} />
         </div>
         <nav aria-label="Footer quick links">
           <h4 className={headCls}>{isSentinel ? 'Company' : 'Quick Links'}</h4>

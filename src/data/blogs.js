@@ -1,4 +1,4 @@
-// The six briefings for /blog and /blog/<slug>, enriched with verified facts from sentinelContent.js and sentinelPages2.json.
+// Six editorial briefings for /blog and /blog/<slug>, built from siteContent.js and servicesData.json.
 // Each article uses a distinct topic-matched image from public/images/.
 export const blogs = [
   {
